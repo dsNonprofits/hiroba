@@ -1,4 +1,4 @@
-# namazu
+# guacamole
 
 [DMDATA.JP](https://dmdata.jp)経由で緊急地震速報（予報）を受け取ってSNSに投げるプログラム一式
 
@@ -13,10 +13,10 @@ flowchart LR
   subgraph DM-D.S.S
     D
   end
-  D--WebSocket-->N(namazu)
-  subgraph namazu
+  D--WebSocket-->N(guacamole)
+  subgraph guacamole
     N--Pub-->Z((ZeroMQ))
-    Z--Sub--> NN(namazu2nostr) & NM(namazu2mastodon) & NB(namazu2bluesky) & NM2(namazu2mixi2)
+    Z--Sub--> NN(guacamole2nostr) & NM(guacamole2mastodon) & NB(guacamole2bluesky) & NM2(guacamole2mixi2)
   end
   NN--WebSocket-->SN[nostr]
   NM--REST API-->SM[mastodon]
@@ -33,13 +33,13 @@ flowchart LR
 ## 投稿先
 
 * mastodon
-    * [@namazu@fedi.matsuu.org](https://fedi.matsuu.org/@namazu)
+    * [@guacamole@fedi.matsuu.org](https://fedi.matsuu.org/@guacamole)
 * nostr
-    * [npub1namazu7um9xvgfpax6yrk9tl3segxpgac67jx7cuttzqp7usem9sqavlhz](https://iris.to/npub1namazu7um9xvgfpax6yrk9tl3segxpgac67jx7cuttzqp7usem9sqavlhz)
+    * [npub1guacamole7um9xvgfpax6yrk9tl3segxpgac67jx7cuttzqp7usem9sqavlhz](https://iris.to/npub1guacamole7um9xvgfpax6yrk9tl3segxpgac67jx7cuttzqp7usem9sqavlhz)
 * bluesky
-    * [@namazu.bsky.social](https://bsky.app/profile/namazu.bsky.social)
+    * [@guacamole.bsky.social](https://bsky.app/profile/guacamole.bsky.social)
 * mixi2
-    * [@namazu_eew](https://mixi.social/@namazu_eew)
+    * [@guacamole_eew](https://mixi.social/@guacamole_eew)
 
 ## References
 
