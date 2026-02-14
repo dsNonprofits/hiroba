@@ -1,4 +1,4 @@
-# guacamole
+# assessment
 
 [DMDATA.JP](https://dmdata.jp)経由で緊急地震速報（予報）を受け取ってSNSに投げるプログラム一式
 
